@@ -6,6 +6,8 @@ There are several libusb-0.1 API implementations:
 
 **Take note Debian and Ubuntu still ship with legacy libusb-0.1 and not libusb-compat-0.1. You have to go to them for support if you encountered issues.**
 
+Debian wants to remove legacy libusb-0.1 but they do not want to adopt libusb-compat-0.1. Rather they want to move projects using libusb-0.1 to libusb-1.0. Please check out [Debian bug 810470](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=810470).
+
 [libusb-compat-0.1](https://github.com/libusb/libusb-compat-0.1) is a compatibility library which provides the libusb-0.1 API. New projects should try to use libusb-1.0 API and not libusb-0.1 API. But if libusb-0.1 API needs to be used, then you can use libusb-compat-0.1. Please take note of the [known quirks/differences](https://github.com/libusb/libusb-compat-0.1/blob/master/README) from the legacy libusb-0.1.
 
 [libusb-win32](https://github.com/mcuee/libusb-win32/wiki) is a Windows-only implementation of the libusb-0.1 API plus some Windows only extension APIs. It is in a bug-fix-only maintenance mode. New projects are strongly recommended to use libusb Windows backend and not libusb-win32.
