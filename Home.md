@@ -2,9 +2,9 @@ Welcome to the libusb-compat-0.1 wiki!
 
 There are several libusb-0.1 API implementations:
 
-[libusb-0.1](https://sourceforge.net/projects/libusb/files/libusb-0.1%20%28LEGACY%29/) is the original libusb implementation and it is no longer supported. 
+[libusb-0.1](https://sourceforge.net/projects/libusb/files/libusb-0.1%20%28LEGACY%29/) is the original libusb implementation and it is no longer supported. The initial libusb-0.1 version 0.1.0 was released on Sourceforge on 2000-Feb-16. The last official libusb-0.1 version 0.1.12 was released on Sourceforge on 2006-Mar-04.
 
-**Take note Debian and Ubuntu still ship with legacy libusb-0.1 and not libusb-compat-0.1. You have to go to them for support if you encountered issues.**
+**Unfortunately Debian and Ubuntu still ship with legacy libusb-0.1 and not libusb-compat-0.1. You have to go to them for support if you encountered issues.**
 
 Debian wants to remove legacy libusb-0.1 but they do not want to adopt libusb-compat-0.1. Rather they want to move projects using libusb-0.1 to libusb-1.0. Please check out [Debian bug 810470](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=810470).
 
